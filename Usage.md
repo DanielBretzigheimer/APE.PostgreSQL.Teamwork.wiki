@@ -1,6 +1,6 @@
 # Add Database
-![empty overview](http://imgur.com/JoFH38z.png)
 * Create a new PostgreSQL Database
+![empty overview](http://imgur.com/JoFH38z.png)
 * Open the tool and click the "add" button in the lower right corner
 ![add database](http://imgur.com/putVpww.png)
 * The add database popup is shown
