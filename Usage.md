@@ -1,14 +1,14 @@
 # Add Database
-![empty overview](http://imgur.com/JoFH38z)
+![empty overview](http://imgur.com/JoFH38z.png)
 * Create a new PostgreSQL Database
 * Open the tool and click the "add" button in the lower right corner
-![add database](http://imgur.com/putVpww)
+![add database](http://imgur.com/putVpww.png)
 * The add database popup is shown
 * Select the database from the drop down menu
 * Select a directory to which the diff files are exported
 * Click the "OK" button
 * The popup closes and the overview shows the database you have added
-![overview](http://imgur.com/DXaSCIO)
+![overview](http://imgur.com/DXaSCIO.png)
 * Your database should no contain a new schema which is called "APE.PostgreSQL.Teamwork"
 * The selected folder should contain the dump "0001.dump.sql"
 
