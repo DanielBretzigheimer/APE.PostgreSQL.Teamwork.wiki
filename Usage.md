@@ -13,12 +13,15 @@
 ![add database](http://imgur.com/putVpww.png)
 ![overview](http://imgur.com/DXaSCIO.png)
 
-# Export
+# Functions
+![standard functions](http://imgur.com/oDSHGUN.png)
+
+## Export
 * Change the structure of your database
 * Press the "Export" button (only available if the database version is up to date)
 * A new window will open which shows you the content of the diff and undo diff file
 
-# Import
+## Import
 * Press the "Import" button (only visible if changed files where found)
 * A popup will open which asks if you want to upgrade to the new version
 * Click the "Yes" button
