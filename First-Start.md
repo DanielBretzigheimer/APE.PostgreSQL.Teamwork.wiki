@@ -9,3 +9,4 @@
 4. The settings popup should open
 5. Check all settings and press "Ok" when done
 6. If the settings are correct you are all set up
+7. [Start using the tool](https://github.com/DanielBretzigheimer/APE.PostgreSQL.Teamwork/wiki/Usage)
